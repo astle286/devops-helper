@@ -1,6 +1,6 @@
 ---
 🙏 Thank you to everyone who has downloaded and used DevOps Helper.  
-![GitHub Downloads](https://img.shields.io/badge/downloads-67-blue?style=flat-square)
+![GitHub Downloads](https://img.shields.io/badge/downloads-792-blue?style=flat-square)
 ---
 
 
